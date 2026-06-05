@@ -182,7 +182,8 @@ const TimeSegmentedModeScreen: React.FC = () => {
       onBack={() => navigation.goBack()}
       onSave={onSave}
       loading={loading || saving}
-      saving={saving}>
+      saving={saving}
+      loadingText={saving ? 'Config...' : 'Reading...'}>
       <KeyboardFormScrollView style={styles.scroll}>
         <SectionSpacer />
         <PickerButtonCell

@@ -162,19 +162,11 @@ export function timeSegmentedPeriodToProtocol(p: TimeSegmentedPeriod): {
   };
 }
 
+/** 对齐 MKAETimeSegmentedController saveDataToDevice：仅校验 interval 非空 */
 export function validateTimeSegmentedSave(periods: TimeSegmentedPeriod[]): string | null {
-  for (let i = 0; i < periods.length; i++) {
-    const p = periods[i];
+  for (const p of periods) {
     if (!p.interval.trim()) {
       return 'Report Interval cannot be empty!';
-    }
-    const interval = parseInt(p.interval, 10);
-    if (Number.isNaN(interval) || interval < 30 || interval > 86400) {
-      return SAVE_VALIDATION_MSG;
-    }
-    const proto = timeSegmentedPeriodToProtocol(p);
-    if (proto.startHour < 0 || proto.startHour > 24 || proto.endHour < 0 || proto.endHour > 24) {
-      return SAVE_VALIDATION_MSG;
     }
   }
   return null;
