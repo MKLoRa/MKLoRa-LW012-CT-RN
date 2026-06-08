@@ -48,17 +48,10 @@ import TimeSegmentedModeScreen from '../screens/TimeSegmentedModeScreen';
 import VibrationScreen from '../screens/VibrationScreen';
 import AuxiliaryScreen from '../screens/AuxiliaryScreen';
 import AxisSettingScreen from '../screens/AxisSettingScreen';
-import AlertAlarmSettingsScreen from '../screens/AlertAlarmSettingsScreen';
-import SosAlarmSettingsScreen from '../screens/SosAlarmSettingsScreen';
-import LightMonitorSettingsScreen from '../screens/LightMonitorSettingsScreen';
-import TempMonitorSettingsScreen from '../screens/TempMonitorSettingsScreen';
 import IndicatorSettingsScreen from '../screens/IndicatorSettingsScreen';
 import LocalDataSyncScreen from '../screens/LocalDataSyncScreen';
 import ManDownScreen from '../screens/ManDownScreen';
 import TamperAlarmScreen from '../screens/TamperAlarmScreen';
-import AlarmFunctionScreen from '../screens/AlarmFunctionScreen';
-import BatteryScreen from '../screens/BatteryScreen';
-import SystemScreen from '../screens/SystemScreen';
 import {useTabBarDisconnectAlerts} from '../hooks/useTabBarDisconnectAlerts';
 import {navigationRef} from './navigationRef';
 
@@ -360,26 +353,6 @@ export default function AppNavigator() {
           options={{headerShown: false}}
         />
         <Stack.Screen
-          name="AlertAlarmSettings"
-          component={AlertAlarmSettingsScreen}
-          options={{headerShown: false}}
-        />
-        <Stack.Screen
-          name="SosAlarmSettings"
-          component={SosAlarmSettingsScreen}
-          options={{headerShown: false}}
-        />
-        <Stack.Screen
-          name="LightMonitorSettings"
-          component={LightMonitorSettingsScreen}
-          options={{headerShown: false}}
-        />
-        <Stack.Screen
-          name="TempMonitorSettings"
-          component={TempMonitorSettingsScreen}
-          options={{headerShown: false}}
-        />
-        <Stack.Screen
           name="IndicatorSettings"
           component={IndicatorSettingsScreen}
           options={{headerShown: false}}
@@ -399,13 +372,6 @@ export default function AppNavigator() {
           component={TamperAlarmScreen}
           options={{headerShown: false}}
         />
-        <Stack.Screen
-          name="AlarmFunction"
-          component={AlarmFunctionScreen}
-          options={{headerShown: false}}
-        />
-        <Stack.Screen name="Battery" component={BatteryScreen} />
-        <Stack.Screen name="System" component={SystemScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   );

@@ -37,17 +37,10 @@ export type RootStackParamList = {
   Vibration: undefined;
   Auxiliary: undefined;
   AxisSetting: undefined;
-  AlertAlarmSettings: undefined;
-  SosAlarmSettings: undefined;
-  LightMonitorSettings: undefined;
-  TempMonitorSettings: undefined;
   IndicatorSettings: undefined;
   LocalDataSync: undefined;
   ManDown: undefined;
   TamperAlarm: undefined;
-  AlarmFunction: undefined;
-  Battery: undefined;
-  System: undefined;
 };
 
 export type MainTabParamList = {
