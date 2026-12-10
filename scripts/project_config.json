@@ -1,0 +1,46 @@
+{
+  "source_template": "/Users/aa/Desktop/RN/LoRa/MKLoRaWANAE",
+  "target_dir": "/Users/aa/Desktop/RN/LoRa/MKLoRaWANMTE",
+  "native_sdk_path": "/Users/aa/Desktop/MKLoRaApp/Modules/MKLoRaWAN-MTE/MKLoRaWAN-MTE/Classes/SDK",
+  "native_assets_path": "/Users/aa/Desktop/MKLoRaApp/Modules/MKLoRaWAN-MTE/MKLoRaWAN-MTE/Assets",
+  "from": {
+    "rn_project": "MKLoRaWANAE",
+    "native_module": "MKLoRaWAN-AE",
+    "display_name": "MKLoRaWAN-AE",
+    "display_name_us": "MKLoRaWAN_AE",
+    "sdk_prefix": "MKAE",
+    "moko_prefix": "MokoAE",
+    "task_prefix": "mk_ae_",
+    "api_prefix": "ae",
+    "android_package": "com.mklorawanAE",
+    "password_key": "mk_ae_passwordKey",
+    "task_adopter_file": "MKAETaskAdopter",
+    "native_class": "MKAENative",
+    "dfu_class": "MKAEDfu"
+  },
+  "to": {
+    "rn_project": "MKLoRaWANMTE",
+    "native_module": "MKLoRaWAN-MTE",
+    "display_name": "MKLoRaWAN-MTE",
+    "display_name_us": "MKLoRaWAN_MTE",
+    "sdk_prefix": "MKMU",
+    "moko_prefix": "MokoMU",
+    "task_prefix": "mk_mu_",
+    "api_prefix": "mu",
+    "android_package": "com.mklorawanaf",
+    "password_key": "mk_mu_passwordKey",
+    "task_adopter_file": "MKMUTaskAdopter",
+    "native_class": "MKMUNative",
+    "dfu_class": "MKMUDfu"
+  },
+  "extra_file_renames": {
+    "aeMsbApi.ts": "muMsbApi.ts"
+  },
+  "options": {
+    "run_generators": true,
+    "npm_install": false,
+    "pod_install": false,
+    "copy_native_assets": true,
+    "copy_template_assets": true
+  }
+}

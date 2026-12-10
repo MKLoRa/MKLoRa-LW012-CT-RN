@@ -9,7 +9,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>MKLoRaWANAE</string>
+	<string>MKLoRaWANAF</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -36,9 +36,9 @@
 		<true/>
 	</dict>
 	<key>NSBluetoothAlwaysUsageDescription</key>
-	<string>需要蓝牙权限以连接 LW012-CT 设备</string>
+	<string>需要蓝牙权限以连接 LW008-MTE 设备</string>
 	<key>NSBluetoothPeripheralUsageDescription</key>
-	<string>需要蓝牙权限以连接 LW012-CT 设备</string>
+	<string>需要蓝牙权限以连接 LW008-MTE 设备</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>需要定位权限以扫描附近的蓝牙设备</string>
 	<key>RCTNewArchEnabled</key>

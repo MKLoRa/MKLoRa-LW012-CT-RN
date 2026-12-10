@@ -1,0 +1,47 @@
+{
+  "_comment": "复制为 project_config.json 后修改 to 段即可创建新产品 RN 工程",
+  "source_template": "/Users/aa/Desktop/RN/LoRa/MKLoRaWANPB",
+  "target_dir": "/Users/aa/Desktop/RN/LoRa/MKLoRaWANBG",
+  "native_sdk_path": "/Users/aa/Desktop/MKLoRaApp/Modules/MKLoRaWAN-BG/MKLoRaWAN-BG/Classes/SDK",
+  "native_assets_path": "/Users/aa/Desktop/MKLoRaApp/Modules/MKLoRaWAN-BG/MKLoRaWAN-BG/Assets",
+  "from": {
+    "rn_project": "MKLoRaWANPB",
+    "native_module": "MKLoRaWAN-PB",
+    "display_name": "LW004-PB",
+    "display_name_us": "LW004_PB",
+    "sdk_prefix": "MKPB",
+    "moko_prefix": "MokoPB",
+    "task_prefix": "mk_pb_",
+    "api_prefix": "pb",
+    "android_package": "com.mklorawanpb",
+    "password_key": "mk_pb_passwordKey",
+    "task_adopter_file": "MKPBFTaskAdopter",
+    "native_class": "MKPBNative",
+    "dfu_class": "MKPBDfu"
+  },
+  "to": {
+    "rn_project": "MKLoRaWANBG",
+    "native_module": "MKLoRaWAN-BG",
+    "display_name": "LW001-BG",
+    "display_name_us": "LW001_BG",
+    "sdk_prefix": "MKBG",
+    "moko_prefix": "MokoBG",
+    "task_prefix": "mk_bg_",
+    "api_prefix": "bg",
+    "android_package": "com.mklorawanbg",
+    "password_key": "mk_bg_passwordKey",
+    "task_adopter_file": "MKBGTaskAdopter",
+    "native_class": "MKBGNative",
+    "dfu_class": "MKBGDfu"
+  },
+  "extra_file_renames": {
+    "msbApi.ts": "bgMsbApi.ts"
+  },
+  "options": {
+    "run_generators": true,
+    "npm_install": false,
+    "pod_install": false,
+    "copy_native_assets": true,
+    "copy_template_assets": true
+  }
+}
